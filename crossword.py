@@ -14,7 +14,7 @@ st.set_page_config(page_title="🧩 Puzzle Generator", layout="wide")
 
 # ------------------ SIDEBAR ------------------ #
 with st.sidebar:
-    st.image("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJJaAl7gbH1QJiq7ETMO0Vv1fTFYYXE2TVXvI7fhtaWhxWAiNMPgNTyMEx7rRTbPPiC7MXtya_Xpag-2Ez6rGZxJUTAK2H7zaXsysFCNdNj4efwRe0BgRSstyriuqjkLK9uWOmZOeski78t1y_-COd15Vd9f2iKzdQmw4xdYG4C6qplsdKpmEX8RTu0kz7/s320/avatar14-fotor-20250806105116.png", width=80)
+    st.image("https://fcit.usf.edu/matrix/wp-content/uploads/Radio-Bot-Animated.gif", width=80)
     st.markdown("## 📘 Petunjuk")
     st.info("1. Unggah file CSV\n2. Pilih tab Puzzle\n3. Klik tombol Generate")
 
@@ -25,7 +25,7 @@ with st.sidebar:
     dark_mode = st.toggle("🌗 Mode Gelap")
 
     st.markdown("---")
-    st.markdown("Created with ❤️ by Ahmad")
+    st.markdown("Created with ❤️ by Susawa")
 
 img_size = grid_size * cell_size
 
@@ -290,3 +290,4 @@ if uploaded_file and (generate or "generated" not in st.session_state):
 
     except Exception as e:
         st.error(f"⚠️ Terjadi kesalahan: {e}")
+
